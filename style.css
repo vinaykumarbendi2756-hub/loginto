@@ -1,0 +1,104 @@
+ * {
+        margin: 5;
+        padding: 5;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        background-image: url("back.jpg");
+
+    }
+    @keyframes float {
+        0% { transform: translateY(0) rotate(0deg); }
+        50% { transform: translateY(-40px) rotate(180deg); }
+        100% { transform: translateY(0) rotate(360deg); }
+    }
+
+    /* login card */
+    .login-box {
+        position: relative;
+        width: 350px;
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+        animation: fadeIn 1.2s ease;
+        z-index: 1;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    .login-box h2 {
+        text-align: center;
+        color: #00ffff;
+        margin-bottom: 30px;
+        letter-spacing: 1px;
+    }
+
+    .input-box {
+        position: relative;
+        margin-bottom: 25px;
+    }
+
+    .input-box input {
+        width: 100%;
+        padding: 10px 0;
+        font-size: 18px;
+        color: #272424;
+        border: none;
+        border-bottom: 2px solid #00ffff;
+        background: transparent;
+        outline: none;
+    }
+
+    .input-box label {
+        position: absolute;
+        top: 10px;
+        left: 0;
+        color: #2c2828;
+        pointer-events: none;
+        transition: 0.4s;
+    }
+
+    .input-box input:focus ~ label,
+    .input-box input:valid ~ label {
+        top: -15px;
+        font-size: 12px;
+        color: #00ffff;
+    }
+
+    .login-btn {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        background: linear-gradient(90deg, #00ffff, #00bcd4);
+        color: #000;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 0 15px #00ffff;
+    }
+
+    .login-btn:hover {
+        box-shadow: 0 0 25px #00ffff, 0 0 50px #00ffff;
+        transform: scale(1.05);
+    
+    }
+
+    .extra a {
+        color: #00ffff;
+        text-decoration: none;
+    }
